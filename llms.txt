@@ -75,3 +75,10 @@ The form prepares a brief on your device. You can copy it or open it as a text m
 - [Project planning](https://visiontilemn.com/#planning)
 - [Service area](https://visiontilemn.com/#area)
 - [Contact and project brief](https://visiontilemn.com/#contact)
+
+## Service pages
+
+- [Tile installation in the Twin Cities](https://visiontilemn.com/tile-installation-twin-cities-mn/)
+- [Bathroom remodeling in the Twin Cities](https://visiontilemn.com/bathroom-remodeling-twin-cities-mn/)
+- [Kitchen backsplash installation in the Twin Cities](https://visiontilemn.com/backsplash-installation-twin-cities-mn/)
+- [Tile repair in the Twin Cities](https://visiontilemn.com/tile-repair-twin-cities-mn/)
